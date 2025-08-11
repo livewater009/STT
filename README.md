@@ -49,7 +49,7 @@ To use the app, simply click the "Start Recording" button and speak into your mi
 
 ## Credits
 
-This app was built by [Hamza](https://github.com/untilhamza) using the Google Speech-to-Text API.
+This app was built by using the Google Speech-to-Text API.
 
 ## License
 
